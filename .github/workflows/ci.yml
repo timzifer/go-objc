@@ -9,21 +9,9 @@ permissions:
   contents: read
 
 jobs:
-  # The Intel job is the one that counts. Apple silicon runners are often not to be had, so that job is optional.
+  # The Mac is an Intel one because those runners are to be had. For Apple silicon see apple-silicon.yml.
   test:
-    name: ${{ matrix.name }}
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - name: test
-            os: macos-26-intel
-            optional: false
-          - name: test (latest, optional)
-            os: macos-latest
-            optional: true
-    runs-on: ${{ matrix.os }}
-    continue-on-error: ${{ matrix.optional }}
+    runs-on: macos-26-intel
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
