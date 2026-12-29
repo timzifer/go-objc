@@ -48,6 +48,18 @@ objc.ID(ClsNSStatusBar).Send(SelSystemStatusBar)
 macOS services around them. It was a part of `github.com/timzifer/appkit` until v0.12; numbers such
 as `appkit#12` in the history belong there.
 
+## Related modules
+
+Small modules for desktop programs in Go. Each can be used on its own, builds without cgo and is under MIT.
+
+| Module | What |
+|---|---|
+| [systray](https://github.com/timzifer/systray) | A system tray icon with a menu, for macOS and Windows |
+| [keryx](https://github.com/timzifer/keryx) | Desktop notifications |
+| [argos](https://github.com/timzifer/argos) | Sleep, wake, display, lock and screen saver events on macOS, Windows and Linux |
+| [go-macapp](https://github.com/timzifer/go-macapp) | Your program as macOS sees it: `NSApp`, main loop, menus, bundle, start at login |
+| [go-mactrust](https://github.com/timzifer/go-mactrust) | Secure Enclave, keychain, socket peers and code signatures on macOS |
+
 ## Working on it
 
 ```sh
@@ -55,8 +67,8 @@ CGO_ENABLED=1 go test -race ./...   # needs a Mac; without one only the generato
 GOOS=darwin go vet ./...
 ```
 
-Report security issues privately through
-[GitHub](https://github.com/timzifer/go-objc/security/advisories/new).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues privately, as described in
+[SECURITY.md](SECURITY.md).
 
 ## License
 
