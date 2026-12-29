@@ -1,5 +1,15 @@
 # go-objc
 
+<p align="center">
+  <img src="docs/images/gopher.png" alt="go-objc gopher" width="200">
+</p>
+
+[![CI](https://github.com/timzifer/go-objc/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/go-objc/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/go-objc.svg)](https://pkg.go.dev/github.com/timzifer/go-objc)
+[![Release](https://img.shields.io/github/v/release/timzifer/go-objc?sort=semver)](https://github.com/timzifer/go-objc/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/go-objc)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **The Objective-C runtime for Go, without cgo.** Package `objc`, a small layer over
 [purego](https://github.com/ebitengine/purego).
 
